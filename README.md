@@ -12,7 +12,7 @@ katalogizací, archivací a zpřístupněním počítačových her. EPC je urče
 institucí zabývajících se dlouhodobou ochranou počítačových her. Funkce a architektura EPC jsou podrobněji popsány 
 v dokumentaci.
 
-![KONCEPT] (Images/EPC.png)
+![Koncept](Images/EPC.png)
 
 Tento repozitář obsahuje dokumentaci popisující architekturu a řešení Emulačního a prezentačního centra  vytvořeného 
 pro dlouhodobou ochranu počítačových her. Systém je zamýšlený pro provoz v rámci infrastruktury paměťových institucí.
@@ -49,8 +49,3 @@ This repository contains documentation describing the architecture and solution 
 Center created for the long-term protection of computer games. The system is intended to operate within the 
 infrastructure of memory institutions.
 
-
-
-
-# emulation-presentation-center
-Documentation and result repository for the Emulation and Presentation Center (NAKI3)
