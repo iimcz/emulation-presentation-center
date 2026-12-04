@@ -22,12 +22,15 @@ pro dlouhodobou ochranu počítačových her. Systém je zamýšlený pro provoz
 
 
 * [Dokumentace EPC](https://github.com/iimcz/emulation-presentation-center/blob/main/EPC_DR-FVZ-01-2026_dokumentace.pdf)
-* [Dokumentace EPC](https://github.com/iimcz/emulation-presentation-center/blob/main/EPC_DR-FVZ-01-2026_dokumentace.pdf) 
 * [Dokumentace zdrojových kódů](https://github.com/iimcz/emulation-presentation-center/blob/main/EPC_DR-FVZ-01-2026_refdoc.pdf) 
 * [Uživatelský manuál](https://github.com/iimcz/emulation-presentation-center/blob/main/EPC_DR-FVZ-01-2026_uzivatelska_prirucka.pdf) 
 * [Protokol testu funkčnosti EPC](https://github.com/iimcz/emulation-presentation-center/blob/main/EPC_PTF-DR-FVZ-01-2026.pdf) 
 * [Zdrojové soubory EPC](https://github.com/iimcz/mas-asec/)
 * [Licence](https://github.com/iimcz/emulation-presentation-center/blob/main/LICENCE)
+
+# Dokumentace k ostatním částem ekosystému
+* [Systém pro technickou správu (Dokumentace)](https://github.com/iimcz/technical-management-system) 
+* [Multisystémová akviziční stanice (Dokumentace)](https://github.com/iimcz/mas-firmware)
 
 
 
