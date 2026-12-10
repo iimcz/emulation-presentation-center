@@ -32,8 +32,9 @@ pro dlouhodobou ochranu počítačových her. Systém je zamýšlený pro provoz
 * [Systém pro technickou správu (STS) - repozitář](https://github.com/iimcz/technical-management-system) 
 * [Multisystémová akviziční stanice (MAS) - repozitář](https://github.com/iimcz/mas-firmware)
 
------
------
+
+-------
+-------
 
 ## Emulation and Presentation Center
 
