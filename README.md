@@ -24,7 +24,7 @@ pro dlouhodobou ochranu počítačových her. Systém je zamýšlený pro provoz
 * [Dokumentace EPC](https://raw.githubusercontent.com/iimcz/emulation-presentation-center/main/EPC_DR-FVZ-01-2026_dokumentace.pdf)
 * [Uživatelský manuál](https://raw.githubusercontent.com/iimcz/emulation-presentation-center/main/EPC_DR-FVZ-01-2026_udokumentace.pdf) 
 * [Protokol testu funkčnosti EPC](https://raw.githubusercontent.com/iimcz/emulation-presentation-center/main/EPC_PTF-DR-FVZ-01-2026.pdf)
-* [Zdrojové soubory EPC](https://github.com/iimcz/emulation-presentation-center/)
+* Zdrojové soubory EPC: [Backend repozitář](https://github.com/iimcz/epc-backend), [Frontend repozitář](https://github.com/iimcz/epc-ui)
 * [Dokumentace zdrojových kódů](https://raw.githubusercontent.com/iimcz/emulation-presentation-center/main/EPC_DR-FVZ-01-2026_zsdokumentace.pdf)
 * [Licence](https://github.com/iimcz/emulation-presentation-center/blob/main/LICENCE)
 
